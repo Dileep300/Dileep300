@@ -1,10 +1,10 @@
 # Hi, I'm Dileep Ravilla
 
-Operations analyst moving deeper into data work. I am finishing an M.S. in IT Management at Belhaven University, expected April 2027. Before that, I spent about 2 years as an Operations Analyst at MyCaptain.
+Operations analyst moving deeper into data work. I am finishing an M.S. in IT Management at Belhaven University, expected in April 2027. Before that, I spent about 2 years as an Operations Analyst at MyCaptain.
 
 I am looking for business, data, operations, and IT/systems analyst roles.
 
-# Skills: SQL, Excel, Python, Tableau, dbt Data Build Tool.
+**Skills:** SQL, Excel, Python, Tableau.
 
 # Projects
 
